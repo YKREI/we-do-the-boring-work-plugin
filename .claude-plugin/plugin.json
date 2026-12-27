@@ -1,7 +1,7 @@
 {
   "name": "we-do-the-boring-work",
   "displayName": "We Do The Boring Work",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "license": "MIT",
   "description": "Bookkeeping checks for small businesses of every kind: find money leaks, work out what you can spend or pay yourself, forecast cash for 13 weeks, read the month the way your industry should, close the month, match card and app payouts to the bank, get ready for a loan, and get the year ready for your CPA. Includes a connector for guides and calculators.",
   "author": {

@@ -1,6 +1,6 @@
 ---
 name: read-my-month
-description: "Read a business's monthly profit and loss and balance sheet the way its kind of business should be read, starting with the one number that matters most for that trade, and say in plain words what changed and what to do. Use when someone shares a P&L or balance sheet, asks how the month went, what their numbers mean, or whether their margins are fine."
+description: "Read a business's monthly profit and loss and balance sheet the way its kind of business should be read, starting with the one number that matters most for that trade, and say in plain words what changed and what to do. Use when someone shares a profit and loss or balance sheet, asks how the month went, what their numbers mean, or whether their margins are fine."
 ---
 
 # Read my month, the way my kind of business should
@@ -27,10 +27,10 @@ Every kind of business has one number to read first. A restaurant reads food and
 
 ## Steps
 
-1. Find out the kind of business and the number it reads first. If this plugin's connector is on, get it from there, along with the calculator made for it. If not, agree on the number with the owner.
+1. Find out the kind of business and the number it reads first. If this plugin's connector is on, look the number up in it, along with the calculator made for it. If not, agree on the number with the owner.
 2. Check the report before you read it. Is every bank and card account matched to its statement? Are there uncategorized items? If the report is not finished, say so first, because the answer may change.
 3. Work out the number to read first, from the owner's figures. If the report mixes costs that this number needs apart, such as materials and office supplies, say which lines to split.
-4. Compare it with the owner's own past months. Do not compare it with an industry average unless the owner brings one with a source.
+4. Compare it with the owner's own past months. Do not compare it with an industry average unless the owner brings one and says who published it.
 5. Read down the profit and loss: revenue, the cost of what was sold, gross profit, running costs, net income. For each line that moved, show the dollars and the share of revenue.
 6. Explain the 3 biggest changes. For each, say what the report shows and what only the owner can answer.
 7. Read the balance sheet: cash, who owes them, what they owe, and deposits or gift cards they have not earned yet.
