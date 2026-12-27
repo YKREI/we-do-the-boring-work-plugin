@@ -1,0 +1,29 @@
+{
+  "name": "we-do-the-boring-work",
+  "displayName": "We Do The Boring Work",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Bookkeeping checks for small businesses of every kind: find money leaks, work out what you can spend or pay yourself, forecast cash for 13 weeks, read the month the way your industry should, close the month, match card and app payouts to the bank, get ready for a loan, and get the year ready for your CPA. Includes a connector for guides and calculators.",
+  "author": {
+    "name": "We Do The Boring Work",
+    "email": "yes@wedotheboringwork.com",
+    "url": "https://wedotheboringwork.com"
+  },
+  "homepage": "https://wedotheboringwork.com/connect-your-ai",
+  "repository": "https://github.com/YKREI/we-do-the-boring-work-plugin",
+  "keywords": [
+    "bookkeeping",
+    "small-business",
+    "cash-flow",
+    "profit-and-loss",
+    "month-end-close",
+    "reconciliation",
+    "owner-pay",
+    "business-loan"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://wedotheboringwork.com/connect-your-ai",
+  "supportUrl": "https://wedotheboringwork.com/connect-your-ai",
+  "privacyPolicyUrl": "https://wedotheboringwork.com/privacy",
+  "termsOfServiceUrl": "https://wedotheboringwork.com/terms"
+}
