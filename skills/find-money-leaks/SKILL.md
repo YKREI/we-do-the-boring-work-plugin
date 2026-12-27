@@ -26,18 +26,18 @@ A money leak is money that leaves the business for nothing: a bill paid twice, a
 
 ## Steps
 
-1. List every payment out, from every account, with the date, the name, the amount and the account. Clean up the names so the same vendor shows under one name.
-2. Look for a bill paid twice. Match on the same vendor and the same amount, first within 45 days, then with the same invoice number at any date. Check across accounts too: once by card and once by check is common. Then check if a refund or credit already came back.
-3. Set aside payments that repeat on purpose, such as rent, payroll and loan payments. They are not duplicates.
+1. List every payment out, from every account, with the date, the name, the amount and the account. Clean up the names so the same vendor shows under one name. Leave out money moved between the owner's own accounts and payments to the business's own cards, or the same dollar is counted twice.
+2. Look for a bill paid twice. Match on the same vendor and the same amount, first within 45 days, then with the same invoice number at any date. Check across accounts too: once by card and once by check is common. For a charge that covers a year or more, such as a web address renewal, look across the whole period, not 45 days. Also look for a payment to a person that matches a store charge within a few days: it can be a worker paid back for something the company card already paid. Then check if a refund or credit already came back. When the same amount shows up several times on one day, put it on one line with the count, and ask for the orders first. It can be separate loads, items or addresses.
+3. Set aside payments that repeat on purpose, such as rent, payroll, loan payments, monthly bills and subscriptions. They are not duplicates.
 4. List every charge that comes back on a schedule: monthly, quarterly or yearly. Show what each costs now, what it cost at first, and its cost over 12 months. Mark any that went up.
 5. Ask the owner about each subscription: who uses it, and would anyone notice if it stopped. Do not call one unused until the owner says so. Also ask about 2 that do the same job.
-6. List fees: overdraft, late payment, wire, account and card interest. Add up each kind.
+6. List fees: overdraft, late payment, wire, monthly account fees, yearly card fees and cash advance fees. Add up each kind. Keep card interest on its own line, because it only drops when the balance is paid down.
 7. Match card charges to receipts. List each charge with no receipt, largest first.
 8. If you looked up this kind of business, check the leaks its page names. An online store pays for apps it no longer uses. A shop pays for parts it returned.
 
 ## What to report back
 
-1. The total in 2 parts, never added together as one number: money that may come back once (paid twice, less any refund) and money to save each month (unused subscriptions, fees), with the 12-month figure beside it.
+1. The total in 2 parts, never added together as one number: money that may come back once (paid twice, less any refund) and money to save each month (unused subscriptions, fees), with the 12-month figure beside it. Card interest goes on its own line under both.
 2. A table of what may have been paid twice: vendor, both dates, both amounts, both accounts, and what proves it or what to ask.
 3. A table of subscriptions: name, monthly cost, 12-month cost, and used, not used or ask.
 4. Fees by kind, and charges with no receipt.
